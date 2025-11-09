@@ -1,0 +1,542 @@
+[
+  {
+    "step": 0,
+    "joint_positions": [
+      0.0,
+      0.0,
+      0.0,
+      0.3181980515339463,
+      0.0,
+      0.0
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.0
+  },
+  {
+    "step": 1,
+    "joint_positions": [
+      0.48808397169096024,
+      0.0,
+      0.0,
+      0.42011119192374075,
+      0.0,
+      0.22294344764321827
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.03333333333333333
+  },
+  {
+    "step": 2,
+    "joint_positions": [
+      0.8917737905728731,
+      0.0,
+      0.0,
+      0.4493832906395582,
+      0.0,
+      0.29835656861048204
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.06666666666666667
+  },
+  {
+    "step": 3,
+    "joint_positions": [
+      1.1412678195541843,
+      0.0,
+      0.0,
+      0.4009529358847655,
+      0.0,
+      0.176335575687742
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.1
+  },
+  {
+    "step": 4,
+    "joint_positions": [
+      1.1934262744419282,
+      0.0,
+      0.0,
+      0.28319417597242696,
+      0.0,
+      -0.06237350724532773
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.13333333333333333
+  },
+  {
+    "step": 5,
+    "joint_positions": [
+      1.0392304845413265,
+      0.0,
+      0.0,
+      0.11646857029613444,
+      0.0,
+      -0.25980762113533157
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.16666666666666666
+  },
+  {
+    "step": 6,
+    "joint_positions": [
+      0.705342302750968,
+      0.0,
+      0.0,
+      -0.07039550926810383,
+      0.0,
+      -0.28531695488854614
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.2
+  },
+  {
+    "step": 7,
+    "joint_positions": [
+      0.2494940289813112,
+      0.0,
+      0.0,
+      -0.24508756575676216,
+      0.0,
+      -0.12202099292274006
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.23333333333333334
+  },
+  {
+    "step": 8,
+    "joint_positions": [
+      -0.24949402898131093,
+      0.0,
+      0.0,
+      -0.3774017555754408,
+      0.0,
+      0.12202099292273993
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.26666666666666666
+  },
+  {
+    "step": 9,
+    "joint_positions": [
+      -0.7053423027509678,
+      0.0,
+      0.0,
+      -0.4444597532678119,
+      0.0,
+      0.2853169548885461
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.3
+  },
+  {
+    "step": 10,
+    "joint_positions": [
+      -1.0392304845413263,
+      0.0,
+      0.0,
+      -0.43466662183008076,
+      0.0,
+      0.2598076211353318
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.3333333333333333
+  },
+  {
+    "step": 11,
+    "joint_positions": [
+      -1.1934262744419282,
+      0.0,
+      0.0,
+      -0.3497156826556371,
+      0.0,
+      0.06237350724532826
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.36666666666666664
+  },
+  {
+    "step": 12,
+    "joint_positions": [
+      -1.1412678195541845,
+      0.0,
+      0.0,
+      -0.20429572488279613,
+      0.0,
+      -0.17633557568774186
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.4
+  },
+  {
+    "step": 13,
+    "joint_positions": [
+      -0.891773790572873,
+      0.0,
+      0.0,
+      -0.023551180309324564,
+      0.0,
+      -0.29835656861048204
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.43333333333333335
+  },
+  {
+    "step": 14,
+    "joint_positions": [
+      -0.48808397169096024,
+      0.0,
+      0.0,
+      0.16126557729538513,
+      0.0,
+      -0.22294344764321827
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.4666666666666667
+  },
+  {
+    "step": 15,
+    "joint_positions": [
+      -2.939152317953648e-16,
+      0.0,
+      0.0,
+      0.31819805153394626,
+      0.0,
+      -1.469576158976824e-16
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.5
+  },
+  {
+    "step": 16,
+    "joint_positions": [
+      0.48808397169095974,
+      0.0,
+      0.0,
+      0.42011119192374063,
+      0.0,
+      0.22294344764321808
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.5333333333333333
+  },
+  {
+    "step": 17,
+    "joint_positions": [
+      0.8917737905728725,
+      0.0,
+      0.0,
+      0.44938329063955823,
+      0.0,
+      0.2983565686104821
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.5666666666666667
+  },
+  {
+    "step": 18,
+    "joint_positions": [
+      1.1412678195541843,
+      0.0,
+      0.0,
+      0.4009529358847654,
+      0.0,
+      0.1763355756877421
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.6
+  },
+  {
+    "step": 19,
+    "joint_positions": [
+      1.1934262744419282,
+      0.0,
+      0.0,
+      0.283194175972427,
+      0.0,
+      -0.062373507245327454
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.6333333333333333
+  },
+  {
+    "step": 20,
+    "joint_positions": [
+      1.0392304845413272,
+      0.0,
+      0.0,
+      0.11646857029613512,
+      0.0,
+      -0.25980762113533135
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.6666666666666666
+  },
+  {
+    "step": 21,
+    "joint_positions": [
+      0.7053423027509681,
+      0.0,
+      0.0,
+      -0.0703955092681041,
+      0.0,
+      -0.2853169548885462
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.7
+  },
+  {
+    "step": 22,
+    "joint_positions": [
+      0.24949402898131304,
+      0.0,
+      0.0,
+      -0.2450875657567619,
+      0.0,
+      -0.12202099292274093
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.7333333333333333
+  },
+  {
+    "step": 23,
+    "joint_positions": [
+      -0.24949402898131218,
+      0.0,
+      0.0,
+      -0.3774017555754412,
+      0.0,
+      0.12202099292274053
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.7666666666666667
+  },
+  {
+    "step": 24,
+    "joint_positions": [
+      -0.7053423027509674,
+      0.0,
+      0.0,
+      -0.44445975326781195,
+      0.0,
+      0.285316954888546
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.8
+  },
+  {
+    "step": 25,
+    "joint_positions": [
+      -1.0392304845413265,
+      0.0,
+      0.0,
+      -0.43466662183008076,
+      0.0,
+      0.25980762113533157
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.8333333333333334
+  },
+  {
+    "step": 26,
+    "joint_positions": [
+      -1.1934262744419282,
+      0.0,
+      0.0,
+      -0.3497156826556364,
+      0.0,
+      0.062373507245327364
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.8666666666666667
+  },
+  {
+    "step": 27,
+    "joint_positions": [
+      -1.1412678195541848,
+      0.0,
+      0.0,
+      -0.20429572488279588,
+      0.0,
+      -0.17633557568774177
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.9
+  },
+  {
+    "step": 28,
+    "joint_positions": [
+      -0.8917737905728731,
+      0.0,
+      0.0,
+      -0.023551180309325077,
+      0.0,
+      -0.29835656861048204
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.9333333333333333
+  },
+  {
+    "step": 29,
+    "joint_positions": [
+      -0.4880839716909615,
+      0.0,
+      0.0,
+      0.1612655772953843,
+      0.0,
+      -0.22294344764321875
+    ],
+    "vla_interpretation": {
+      "energetic": true,
+      "smooth": false,
+      "arm_movement": false,
+      "rotation": true
+    },
+    "timestamp": 0.9666666666666667
+  }
+]
